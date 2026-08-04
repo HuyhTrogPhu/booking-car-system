@@ -1,9 +1,9 @@
 package com.bookingcar.identityservice.controller;
 
-import com.bookingcar.dto.request.UserCreationRequest;
-import com.bookingcar.dto.request.UserUpdateRequest;
-import com.bookingcar.dto.response.ApiResponse;
-import com.bookingcar.dto.response.UserResponse;
+import com.bookingcar.dto.request.identity.UserCreationRequest;
+import com.bookingcar.dto.request.identity.UserUpdateRequest;
+import com.bookingcar.dto.response.identity.ApiResponse;
+import com.bookingcar.dto.response.identity.UserResponse;
 import com.bookingcar.identityservice.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

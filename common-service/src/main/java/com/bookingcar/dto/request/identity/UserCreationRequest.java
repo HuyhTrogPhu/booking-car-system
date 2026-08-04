@@ -1,16 +1,18 @@
-package com.bookingcar.dto.response;
+package com.bookingcar.dto.request.identity;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 import lombok.Data;
+import lombok.Getter;
+import lombok.Setter;
 
 @Data
-public class UserResponse {
+@Getter
+@Setter
+public class UserCreationRequest {
 
-    private Long id;
-    
     @NotBlank(message = "USERNAME_INVALID")
     @Size(min = 4, message = "USERNAME_INVALID")
     private String username;
@@ -26,13 +28,11 @@ public class UserResponse {
     @NotBlank(message = "FIRST_NAME_BLANK")
     private String firstName;
 
-    @NotBlank(message = "LAST_NAME_BLAK")
+    @NotBlank(message = "LAST_NAME_BLANK")
     private String lastName;
 
     @NotBlank(message = "PHONE_INVALID")
     @Pattern(regexp = "^\\d{10}$", message = "PHONE_VALID")
     private String phoneNumber;
-
-    private Boolean isActive;
-
+    private Long role;
 }

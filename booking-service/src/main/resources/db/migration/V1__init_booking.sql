@@ -63,10 +63,10 @@ create table cancellation_log
 (
     id            bigint auto_increment primary key,
     booking_id    bigint         not null,
-    reason        text           not null,
-    cancel_by     varchar(50)    not null,
-    cancel_time   varchar(50)    not null,
-    refund_amount decimal(19, 2) not null,
+    reason        text,
+    cancel_by     varchar(50),
+    cancel_time timestamp default current_timestamp,
+    refund_amount decimal(19, 2),
     constraint fk_cancellation_log foreign key (booking_id) references booking (id)
 );
 

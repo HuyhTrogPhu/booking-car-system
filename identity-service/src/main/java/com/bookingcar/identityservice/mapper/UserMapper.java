@@ -1,8 +1,8 @@
 package com.bookingcar.identityservice.mapper;
 
-import com.bookingcar.dto.request.UserCreationRequest;
-import com.bookingcar.dto.request.UserUpdateRequest;
-import com.bookingcar.dto.response.UserResponse;
+import com.bookingcar.dto.request.identity.UserCreationRequest;
+import com.bookingcar.dto.request.identity.UserUpdateRequest;
+import com.bookingcar.dto.response.identity.UserResponse;
 import com.bookingcar.identityservice.entity.User;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;

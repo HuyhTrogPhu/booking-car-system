@@ -1,7 +1,7 @@
 package com.bookingcar.identityservice.mapper;
 
-import com.bookingcar.dto.request.DriverUpdateRequest;
-import com.bookingcar.dto.response.DriverResponse;
+import com.bookingcar.dto.request.identity.DriverUpdateRequest;
+import com.bookingcar.dto.response.identity.DriverResponse;
 import com.bookingcar.identityservice.entity.Driver;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;

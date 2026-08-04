@@ -1,7 +1,7 @@
 package com.bookingcar.identityservice.controller;
 
-import com.bookingcar.dto.request.LoginRequest;
-import com.bookingcar.dto.response.ApiResponse;
+import com.bookingcar.dto.request.identity.LoginRequest;
+import com.bookingcar.dto.response.identity.ApiResponse;
 import com.bookingcar.dto.response.TokenResponse;
 import com.bookingcar.exception.AppException;
 import com.bookingcar.exception.ErrorCode;

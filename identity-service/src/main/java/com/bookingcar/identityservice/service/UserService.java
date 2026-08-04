@@ -1,8 +1,8 @@
 package com.bookingcar.identityservice.service;
 
-import com.bookingcar.dto.request.UserCreationRequest;
-import com.bookingcar.dto.request.UserUpdateRequest;
-import com.bookingcar.dto.response.UserResponse;
+import com.bookingcar.dto.request.identity.UserCreationRequest;
+import com.bookingcar.dto.request.identity.UserUpdateRequest;
+import com.bookingcar.dto.response.identity.UserResponse;
 import com.bookingcar.exception.AppException;
 import com.bookingcar.exception.ErrorCode;
 import com.bookingcar.identityservice.entity.Customer;
@@ -19,7 +19,6 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import java.util.ArrayList;
 import java.util.List;
 
 @Service
