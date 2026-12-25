@@ -9,7 +9,6 @@ import lombok.Setter;
 @Getter
 @Setter
 @Entity
-@Data
 @EqualsAndHashCode(callSuper = true)
 @Table(name = "admin")
 public class Admin extends User {
@@ -19,7 +18,6 @@ public class Admin extends User {
     @Column(name = "last_name")
     private String lastName;
     private String avatar;
-    @Column(name = "phone_number")
-    private String phoneNumber;
+
     private Boolean gender;
 }

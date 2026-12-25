@@ -20,7 +20,7 @@ public class UserController {
 
     @PostMapping("/register")
     public ApiResponse<UserResponse> createUser(@RequestBody @Valid UserCreationRequest userCreationRequest) {
-        return ApiResponse.<UserResponse>builder().result(userService.createUser(userCreationRequest)).build();
+        return ApiResponse.<UserResponse>builder().result(userService.register(userCreationRequest)).build();
     }
 
     @PutMapping("/{userId}")

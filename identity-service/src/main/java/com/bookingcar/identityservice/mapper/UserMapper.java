@@ -16,6 +16,10 @@ public interface UserMapper {
     @Mapping(target = "role", ignore = true)
     User toUser(UserCreationRequest request);
 
+    @Mapping(target = "role", source = "role.role")
+    @Mapping(target = "firstName", ignore = true)
+    @Mapping(target = "lastName", ignore = true)
+    @Mapping(target = "isActive", ignore = true)
     UserResponse toUserResponse(User user);
 
     @Mapping(target = "id", ignore = true)
@@ -25,4 +29,5 @@ public interface UserMapper {
     void updateUser(UserUpdateRequest request, @MappingTarget User user);
 
     List<UserResponse> toUserResponseList(List<User> users);
+
 }

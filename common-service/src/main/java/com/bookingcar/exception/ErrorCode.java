@@ -21,10 +21,23 @@ public enum ErrorCode {
     FIRST_NAME_BLANK(1010, "Tên (First Name) không được để trống"),
     LAST_NAME_BLANK(1011, "Họ (Last Name) không được để trống"),
     PHONE_INVALID(1012, "Số điện thoại không được để trống và phải gồm 10 chữ số"),
-
+    ROLE_INVALID(1015, "Vai trò đăng ký không hợp lệ"),
+    DRIVER_LICENSE_REQUIRED(
+            1016,
+            "Số giấy phép lái xe không được để trống"
+    ),
+    DRIVER_LICENSE_EXISTED(
+            1017,
+            "Số giấy phép lái xe đã được sử dụng"
+    ),
+    PHONE_EXISTED(
+            1018,
+            "Số điện thoại đã được sử dụng"
+    ),
     //Token
     END_TOKEN(1013, "Phiên đăng nhập đã hết hạng vui lòng đăng nhập lại"),
     MISSING_COOKIE(1014, "Không tìm thấy phiên đăng nhập");
+
 
     private final int code;
     private final String message;

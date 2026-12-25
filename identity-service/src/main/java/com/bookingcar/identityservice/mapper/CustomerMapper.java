@@ -12,6 +12,7 @@ import java.util.List;
 @Mapper(componentModel = "spring")
 public interface CustomerMapper {
 
+    @Mapping(source = "user.role.role", target = "user.role")
     CustomerResponse toCustomerResponse(Customer customer);
 
     @Mapping(target = "id", ignore = true)

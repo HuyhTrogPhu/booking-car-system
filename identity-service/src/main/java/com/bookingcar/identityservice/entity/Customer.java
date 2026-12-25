@@ -11,26 +11,26 @@ import java.sql.Date;
 @Getter
 @Setter
 @Entity
-@Data
 @Table(name = "customer")
 public class Customer {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @OneToOne(fetch = FetchType.LAZY)
-    @MapsId
-    @JoinColumn(name = "user_id")
+    @OneToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "user_id", nullable = false, unique = true)
     private User user;
 
     @Column(name = "last_name")
     private String lastName;
     @Column(name = "first_name")
     private String firstName;
-
-    private String avatar;
     @Column(name = "phone_number")
     private String phoneNumber;
+
+    private String avatar;
+
     private Boolean gender;
     private Date birthday;
     private String address;
