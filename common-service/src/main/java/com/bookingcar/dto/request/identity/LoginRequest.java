@@ -1,4 +1,4 @@
-package com.bookingcar.dto.request;
+package com.bookingcar.dto.request.identity;
 
 import lombok.Data;
 import lombok.Getter;

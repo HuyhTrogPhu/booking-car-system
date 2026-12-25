@@ -1,4 +1,4 @@
-package com.bookingcar.dto.response;
+package com.bookingcar.dto.response.identity;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.AllArgsConstructor;

@@ -1,8 +1,8 @@
 package com.bookingcar.identityservice.mapper;
 
-import com.bookingcar.dto.request.UserCreationRequest;
-import com.bookingcar.dto.request.UserUpdateRequest;
-import com.bookingcar.dto.response.UserResponse;
+import com.bookingcar.dto.request.identity.UserCreationRequest;
+import com.bookingcar.dto.request.identity.UserUpdateRequest;
+import com.bookingcar.dto.response.identity.UserResponse;
 import com.bookingcar.identityservice.entity.User;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
@@ -16,6 +16,10 @@ public interface UserMapper {
     @Mapping(target = "role", ignore = true)
     User toUser(UserCreationRequest request);
 
+    @Mapping(target = "role", source = "role.role")
+    @Mapping(target = "firstName", ignore = true)
+    @Mapping(target = "lastName", ignore = true)
+    @Mapping(target = "isActive", ignore = true)
     UserResponse toUserResponse(User user);
 
     @Mapping(target = "id", ignore = true)
@@ -25,4 +29,5 @@ public interface UserMapper {
     void updateUser(UserUpdateRequest request, @MappingTarget User user);
 
     List<UserResponse> toUserResponseList(List<User> users);
+
 }

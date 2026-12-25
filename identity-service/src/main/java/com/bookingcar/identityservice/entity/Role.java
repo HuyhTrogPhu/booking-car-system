@@ -8,7 +8,6 @@ import lombok.Setter;
 @Getter
 @Setter
 @Entity
-@Data
 @Table(name = "role")
 public class Role {
 

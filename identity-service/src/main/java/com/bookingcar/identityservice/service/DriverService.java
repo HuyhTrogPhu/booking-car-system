@@ -1,7 +1,7 @@
 package com.bookingcar.identityservice.service;
 
-import com.bookingcar.dto.request.DriverUpdateRequest;
-import com.bookingcar.dto.response.DriverResponse;
+import com.bookingcar.dto.request.identity.DriverUpdateRequest;
+import com.bookingcar.dto.response.identity.DriverResponse;
 import com.bookingcar.exception.AppException;
 import com.bookingcar.exception.ErrorCode;
 import com.bookingcar.identityservice.entity.Driver;

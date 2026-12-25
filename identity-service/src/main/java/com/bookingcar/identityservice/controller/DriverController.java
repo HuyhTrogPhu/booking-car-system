@@ -1,11 +1,10 @@
 package com.bookingcar.identityservice.controller;
 
 
-import com.bookingcar.dto.request.DriverUpdateRequest;
-import com.bookingcar.dto.response.ApiResponse;
-import com.bookingcar.dto.response.DriverResponse;
+import com.bookingcar.dto.request.identity.DriverUpdateRequest;
+import com.bookingcar.dto.response.identity.ApiResponse;
+import com.bookingcar.dto.response.identity.DriverResponse;
 import com.bookingcar.identityservice.service.DriverService;
-import com.bookingcar.identityservice.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Controller;

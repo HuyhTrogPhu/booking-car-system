@@ -1,9 +1,7 @@
 package com.bookingcar.exception;
 
-import com.bookingcar.dto.response.ApiResponse;
+import com.bookingcar.dto.response.identity.ApiResponse;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.MethodArgumentNotValidException;
-import org.springframework.web.bind.annotation.ControllerAdvice;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
